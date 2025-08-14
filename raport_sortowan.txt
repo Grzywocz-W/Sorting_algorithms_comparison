@@ -1,0 +1,18 @@
+RAPORT ALGORYTMOW SORTOWANIA 
+
+LP.             NAZWA              ---    LICZBA SORTOWANYCH ELEMENTOW  ---               CZAS(s)               
+1.  Sortowanie przez wstawianie    ---                20                ---      2.1600000000177033e-05      
+2.  Sortowanie przez wstawianie    ---               200                ---      0.0022749000000001907       
+3.  Sortowanie przez wstawianie    ---              50000               ---           100.7663672            
+4.      Sortowanie babelkowe       ---                20                ---      2.0599999999149077e-05      
+5.      Sortowanie babelkowe       ---               200                ---      0.0012755999999995993       
+6.      Sortowanie babelkowe       ---              50000               ---        115.75882880000002        
+7.           Quick sort            ---                20                ---      3.890000002115812e-05       
+8.           Quick sort            ---               200                ---       0.000282599999991362       
+9.           Quick sort            ---              50000               ---       0.11665729999998575        
+10.            Heapsort             ---                20                ---      4.050000001143417e-05       
+11.            Heapsort             ---               200                ---      0.0005650999999886608       
+12.            Heapsort             ---              50000               ---        0.3354590000000144        
+13.           Merge sort            ---                20                ---      4.179999999109896e-05       
+14.           Merge sort            ---               200                ---      0.00046629999999936445      
+15.           Merge sort            ---              50000               ---        0.1901627000000019        
